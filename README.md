@@ -7,7 +7,7 @@ This project focuses on smooth gameplay mechanics, physics-based movement, colli
 
 ## 🎮 Demo
 
-> 📌 **Gameplay Preview**
+> 📌  **Gameplay Preview**
 
 ![Flappy Bird Demo](demo.gif)
 
